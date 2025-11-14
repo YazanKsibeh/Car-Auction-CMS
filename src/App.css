@@ -1,0 +1,36 @@
+*{
+    font-family: "Cairo", sans-serif;
+ 
+}
+
+/* Custom Scrollbar Styling */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 8px; /* Width of the scrollbar */
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #e0e0e0; /* Light gray track */
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #297EFF; /* Blue thumb */
+    border-radius: 4px; /* Rounded edges */
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: #1E5FCC; /* Darker blue on hover */
+  }
+  
+
+
+/* Custom styles for the image gallery dots */
+.image-gallery-thumbnail:focus {
+  outline: none; /* Remove the default focus outline */
+  border: none !important;
+}
+
+.image-gallery-thumbnail.active {
+  background-color: red ;
+  border: none;
+  outline: none;
+}

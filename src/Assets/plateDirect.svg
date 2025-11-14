@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="41" viewBox="0 0 75 41">
+  <g id="Group_5738" data-name="Group 5738" transform="translate(-15 -6.152)">
+    <g id="Rectangle_1233" data-name="Rectangle 1233" transform="translate(15 6.152)" fill="#fff" stroke="#2f2d2d" stroke-width="2">
+      <rect width="75" height="41" rx="5" stroke="none"/>
+      <rect x="1" y="1" width="73" height="39" rx="4" fill="none"/>
+    </g>
+    <text id="price" transform="translate(31 33.152)" fill="#2f2d2d" font-size="20" font-family="SegoeUI, Segoe UI"><tspan x="0" y="0">price</tspan></text>
+    <path id="Path_10255" data-name="Path 10255" d="M8.615,21.723a1.269,1.269,0,1,1-1.269-1.269,1.269,1.269,0,0,1,1.269,1.269" transform="translate(15.523 -6.972)" fill="#312f2f"/>
+    <path id="Path_10256" data-name="Path 10256" d="M8.615,53.848a1.269,1.269,0,1,1-1.269-1.269,1.269,1.269,0,0,1,1.269,1.269" transform="translate(15.523 -15.294)" fill="#312f2f"/>
+    <path id="Path_10257" data-name="Path 10257" d="M76.4,21.723a1.269,1.269,0,1,1-1.269-1.269A1.269,1.269,0,0,1,76.4,21.723" transform="translate(5.599 -6.972)" fill="#312f2f"/>
+    <path id="Path_10258" data-name="Path 10258" d="M76.4,53.848a1.269,1.269,0,1,1-1.269-1.269A1.269,1.269,0,0,1,76.4,53.848" transform="translate(5.599 -15.294)" fill="#312f2f"/>
+  </g>
+</svg>

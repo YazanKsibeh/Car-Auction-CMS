@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="38.108" height="53" viewBox="0 0 38.108 53">
+  <g id="Group_3176" data-name="Group 3176" transform="translate(0 3)">
+    <text id="SYR" transform="translate(10.327 48)" fill="#2f2d2d" font-size="8" font-family="Helvetica"><tspan x="0" y="0">SYR</tspan></text>
+    <text id="سورية" transform="translate(2.054 9)" fill="#2f2d2d" font-size="13" font-family="GeezaPro-Bold, Geeza Pro" font-weight="700"><tspan x="0" y="0">سورية</tspan></text>
+    <g id="Group_3220" data-name="Group 3220" transform="translate(0 15.112)">
+      <g id="Group_3219" data-name="Group 3219">
+        <path id="Path_7317" data-name="Path 7317" d="M11.51,11.4,10.1,10.371h1.75l.54-1.664.541,1.665h1.749L13.261,11.4l.54,1.663-1.416-1.028-1.416,1.028Zm13.338,0-1.416-1.028h1.75l.541-1.664.541,1.665h1.748L26.6,11.4l.541,1.663-1.416-1.028-1.415,1.028ZM0,14.82H38.108V7.409H0Z" transform="translate(0 0)" fill="#fff"/>
+        <rect id="Rectangle_118" data-name="Rectangle 118" width="38.108" height="7.41" fill="#bc0030"/>
+        <path id="Path_7318" data-name="Path 7318" d="M24.308,13.062l1.415-1.028,1.416,1.028L26.6,11.4l1.415-1.03h-1.75l-.54-1.664-.541,1.663H23.433l1.415,1.03Z" transform="translate(0 0)" fill="#429e61"/>
+        <path id="Path_7319" data-name="Path 7319" d="M10.969,13.062l1.416-1.028L13.8,13.062,13.26,11.4l1.415-1.03H12.926l-.541-1.664-.541,1.663H10.1L11.51,11.4Z" transform="translate(0 0)" fill="#429e61"/>
+        <rect id="Rectangle_119" data-name="Rectangle 119" width="38.108" height="7.41" transform="translate(0 14.82)"/>
+      </g>
+    </g>
+  </g>
+</svg>
